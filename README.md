@@ -57,14 +57,30 @@
 
 ## 🚀 Featured Projects
 
-| Project | Technologies |
-|---|---|
-| AI-Based Real-Time Surveillance System | Python, YOLO, OpenCV |
-| Smart Waste Segregation System | Python, CNN |
-| Issue Tracker API | FastAPI, PostgreSQL |
-| COVID Activity Tracker | Python, Data Visualization |
-| E-Commerce Application | React.js, JavaScript |
+### 1. E-Commerce Application
+**Technologies:** React.js, JavaScript, HTML, CSS
 
+A multi-category shopping application with product browsing, login and cart functionality.
+
+### 2. Movie Favorites App
+**Technologies:** React.js, JavaScript, HTML, CSS
+
+A movie browsing application that allows users to view movies and add their favorite movies to a favorites list.
+
+### 3. Smart Waste Segregation System
+**Technologies:** Python, CNN
+
+An image classification project for waste categorization.
+
+### 4. Issue Tracker API
+**Technologies:** Python, FastAPI, PostgreSQL
+
+A backend application for issue tracking and REST API development.
+
+### 5. COVID Activity Tracker
+**Technologies:** Python, Data Visualization
+
+A Python project for visualizing COVID-19-related data.
 ---
 
 ## 📊 GitHub Statistics
